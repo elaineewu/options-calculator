@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Black-Scholes Options Calculator
 
-## Getting Started
+An interactive web app for pricing European call and put options using the [Black-Scholes model](https://en.wikipedia.org/wiki/Black%E2%80%93Scholes_model). Adjust inputs in real time and see the theoretical option price along with the Greeks (delta, gamma, theta, and vega).
 
-First, run the development server:
+Built with [Next.js](https://nextjs.org/), TypeScript, and Tailwind CSS.
+
+## What is Black-Scholes?
+
+The Black-Scholes model, published in 1973 by Fischer Black, Myron Scholes, and Robert Merton, provides a closed-form formula for the fair value of a European option under a set of simplifying assumptions:
+
+- The underlying stock price follows geometric Brownian motion with constant volatility
+- The risk-free interest rate is constant
+- There are no dividends or transaction costs
+- The option can only be exercised at expiration (European style)
+
+While real markets often violate these assumptions, Black-Scholes remains a foundational tool in quantitative finance for understanding option pricing and risk sensitivities.
+
+## Getting started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) 18.18 or later
+- npm (included with Node.js)
+
+### Run locally
 
 ```bash
+git clone <your-repo-url>
+cd options-calculator
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Other commands
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build   # Production build
+npm run start   # Serve production build
+npm run lint    # Run ESLint
+```
 
-## Learn More
+## Educational use only
 
-To learn more about Next.js, take a look at the following resources:
+This calculator is intended for **educational purposes only**. It does not constitute financial advice. Actual options pricing depends on dividends, early exercise (American options), bid-ask spreads, liquidity, and other factors not captured here.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## License
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
